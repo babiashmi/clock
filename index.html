@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071b3a">
+    <title>Chronos | Premium Digital Clock</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <main class="dashboard">
+
+        <nav class="navbar">
+            <a href="#" class="brand">
+                <span class="brand-icon">C</span>
+                <span>CHRONOS<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="nav-right">
+                <span class="live-indicator"></span>
+                <span>LIVE TIME</span>
+            </div>
+        </nav>
+
+        <section class="hero">
+
+            <div class="hero-label">
+                <span class="label-line"></span>
+                PRECISION IN EVERY SECOND
+            </div>
+
+            <h1>Time, beautifully <span>measured.</span></h1>
+
+            <p class="hero-description">
+                A refined experience of time, designed with clarity,
+                precision and simplicity.
+            </p>
+
+        </section>
+
+        <section class="clock-card">
+
+            <div class="card-top">
+                <div>
+                    <p class="eyebrow">CURRENT LOCAL TIME</p>
+                    <p class="location">
+                        <span class="location-dot"></span>
+                        Your local timezone
+                    </p>
+                </div>
+
+                <div class="live-badge">
+                    <span></span> LIVE
+                </div>
+            </div>
+
+            <div class="clock-content">
+
+                <div class="analog-wrapper">
+
+                    <div class="analog-clock">
+
+                        <div class="clock-ring"></div>
+
+                        <div class="clock-number n12">12</div>
+                        <div class="clock-number n3">03</div>
+                        <div class="clock-number n6">06</div>
+                        <div class="clock-number n9">09</div>
+
+                        <div class="tick tick-1"></div>
+                        <div class="tick tick-2"></div>
+                        <div class="tick tick-3"></div>
+                        <div class="tick tick-4"></div>
+
+                        <div class="clock-hand hour-hand" id="hourHand"></div>
+                        <div class="clock-hand minute-hand" id="minuteHand"></div>
+                        <div class="clock-hand second-hand" id="secondHand"></div>
+
+                        <div class="clock-center"></div>
+
+                    </div>
+
+                    <p class="analog-caption">ANALOG MOVEMENT</p>
+
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="digital-wrapper">
+
+                    <div class="digital-time">
+                        <span id="hours">00</span>
+                        <span class="separator">:</span>
+                        <span id="minutes">00</span>
+                        <span class="seconds-block">
+                            <span class="separator">:</span>
+                            <span id="seconds">00</span>
+                        </span>
+                    </div>
+
+                    <div class="time-meta">
+                        <span id="ampm">AM</span>
+                        <span class="meta-divider"></span>
+                        <span id="timezone">IST (UTC+5:30)</span>
+                    </div>
+
+                    <div class="date-panel">
+                        <div class="calendar-icon">▦</div>
+                        <div>
+                            <p id="day">Thursday</p>
+                            <span id="date">November 26, 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="format-control">
+                        <span>TIME FORMAT</span>
+
+                        <div class="toggle-group">
+                            <button class="format-btn active" id="btn12">12 H</button>
+                            <button class="format-btn" id="btn24">24 H</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="card-bottom">
+                <span>CHRONOS PRECISION ENGINE</span>
+                <span>DESIGNED FOR EVERY MOMENT <b>✦</b></span>
+            </div>
+
+        </section>
+
+        <section class="info-grid">
+
+            <div class="info-card">
+                <span class="info-icon">◷</span>
+                <p>REAL-TIME</p>
+                <h3>Live Updates</h3>
+                <span>Accurate second-by-second display</span>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">◉</span>
+                <p>INTERFACE</p>
+                <h3>Glass Design</h3>
+                <span>Modern frosted glass experience</span>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">✧</span>
+                <p>PRECISION</p>
+                <h3>Dual Display</h3>
+                <span>Digital and analog timekeeping</span>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>© 2026 CHRONOS</span>
+            <span>TIME IS YOUR MOST VALUABLE ASSET.</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
